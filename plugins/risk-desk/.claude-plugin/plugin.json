@@ -1,0 +1,27 @@
+{
+  "name": "risk-desk",
+  "version": "0.2.0",
+  "description": "Portfolio risk an agent can drive, from supplied data only: historical and model VaR and Expected Shortfall with backtests, signed linear exposure, Greeks and full revaluation of European options, VaR and ES attribution, limits and pre-trade what-if, liquidity-adjusted VaR, explicit, historical and reverse stress scenarios that carry no probability, SA-CCR and exposure profiles, portfolio credit VaR, FRTB capital pieces, and XVA through a local Open Source Risk Engine project. Research software, not investment advice.",
+  "author": {
+    "name": "Iman Samizadeh"
+  },
+  "homepage": "https://github.com/Iman/agent-driven-risk-desk-and-skills",
+  "repository": "https://github.com/Iman/agent-driven-risk-desk-and-skills",
+  "icon": "./assets/openai-directory-icon.png",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "risk",
+    "value-at-risk",
+    "expected-shortfall",
+    "stress-testing",
+    "portfolio-risk",
+    "xva",
+    "cva",
+    "counterparty-risk",
+    "quantitative-finance",
+    "mcp",
+    "skills",
+    "claude-skills",
+    "agent-skills"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+ "note": "Figures quoted in the documentation, with where each came from. A measured figure was counted in this checkout when this file was written. A pinned figure came from a run against inputs that are not in this repository and was not re-measured. Written by scripts/evidence.py.",
+ "figures": {
+  "tests_collected": {
+   "value": 818,
+   "kind": "measured",
+   "measured_by": "python -m pytest --collect-only -q --color=no",
+   "about": "tests pytest collects in this checkout",
+   "documents": {
+    "README.md": "tests-818%20collected",
+    "docs/IMPLEMENTATION.md": "818 tests collected"
+   },
+   "observed": "2026-11-06"
+  },
+  "unit_coverage": {
+   "value": "93.78",
+   "kind": "measured",
+   "measured_by": "python -m coverage run -m pytest -q --color=no -m unit; python -m coverage json -q",
+   "about": "unit line coverage of src/riskdesk, percent",
+   "documents": {
+    "README.md": "unit%20coverage-93.78%25",
+    "docs/IMPLEMENTATION.md": "93.78 percent",
+    "CHANGELOG.md": "93.78 percent"
+   },
+   "observed": "2026-11-06"
+  },
+  "skills": {
+   "value": 14,
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "plugin skills under plugins/risk-desk/skills",
+   "documents": {
+    "README.md": "14 plugin skills cover these tasks"
+   }
+  },
+  "skills_in_manifest": {
+   "value": 14,
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "skill directories both plugin manifests point at",
+   "documents": {
+    "README.md": "point at the same 14 skill directories"
+   }
+  },
+  "commands": {
+   "value": 10,
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "slash commands under plugins/risk-desk/commands",
+   "documents": {
+    "README.md": "10 commands and"
+   }
+  },
+  "agents": {
+   "value": 4,
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "agents under plugins/risk-desk/agents",
+   "documents": {
+    "README.md": "and 4 agents"
+   }
+  },
+  "mcp_tools": {
+   "value": 30,
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "tools the local MCP server registers",
+   "documents": {
+    "README.md": "30 local MCP tools call the same runtime"
+   }
+  },
+  "notice_files": {
+   "value": 80,
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "upstream notice files retained under notices/",
+   "documents": {
+    "README.md": "80 upstream notice files"
+   }
+  },
+  "notice_distributions": {
+   "value": 48,
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "upstream distributions with a retained notice",
+   "documents": {
+    "README.md": "from 48 distributions"
+   }
+  },
+  "examples": {
+   "value": 29,
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "example input files under examples/",
+   "documents": {
+    "README.md": "29 example input files"
+   }
+  },
+  "energy_exposure_assets": {
+   "value": 6,
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "assets the exposure charts draw for the example book",
+   "documents": {
+    "README.md": "the 6 legs of the synthetic energy book",
+    "docs/IMPLEMENTATION.md": "6 assets"
+   }
+  },
+  "energy_gross_exposure": {
+   "value": "14,100,000.00",
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "gross exposure of examples/energy_book.json, in USD",
+   "documents": {
+    "docs/IMPLEMENTATION.md": "gross exposure 14,100,000.00 USD",
+    "CHANGELOG.md": "gross 14,100,000.00 USD"
+   }
+  },
+  "energy_net_exposure": {
+   "value": "6,000,000.00",
+   "kind": "measured",
+   "measured_by": "scripts/evidence.py record",
+   "about": "net exposure of examples/energy_book.json, in USD",
+   "documents": {
+    "docs/IMPLEMENTATION.md": "net exposure 6,000,000.00 USD",
+    "CHANGELOG.md": "net 6,000,000.00 USD"
+   }
+  },
+  "ore_exposure_dates": {
+   "value": 82,
+   "kind": "pinned",
+   "observed": "2026-09-13",
+   "provenance": "docs/IMPLEMENTATION.md VERIFIED block of 2026-09-13; produced by scripts/ore_smoke.py against an upstream ORE checkout that is not part of this repository",
+   "about": "netting-set exposure dates in the pinned ORE example",
+   "documents": {
+    "docs/ORE.md": "82 netting-set exposure dates",
+    "docs/IMPLEMENTATION.md": "82 netting-set exposure dates"
+   }
+  },
+  "ore_cva": {
+   "value": 42600.768114722014,
+   "kind": "pinned",
+   "observed": "2026-09-13",
+   "provenance": "docs/IMPLEMENTATION.md VERIFIED block of 2026-09-13; a numerical regression value, not model validation",
+   "about": "CVA reported by the pinned ORE example, in EUR",
+   "documents": {
+    "docs/ORE.md": "CVA 42600.768114722014 EUR",
+    "docs/IMPLEMENTATION.md": "CVA 42600.768114722014 EUR"
+   }
+  },
+  "ore_dva": {
+   "value": 62036.0247267215,
+   "kind": "pinned",
+   "observed": "2026-09-13",
+   "provenance": "docs/IMPLEMENTATION.md VERIFIED block of 2026-09-13; a numerical regression value, not model validation",
+   "about": "DVA reported by the pinned ORE example, in EUR",
+   "documents": {
+    "docs/ORE.md": "DVA 62036.0247267215 EUR",
+    "docs/IMPLEMENTATION.md": "DVA 62036.0247267215 EUR"
+   }
+  },
+  "ore_samples": {
+   "value": 1000,
+   "kind": "pinned",
+   "observed": "2026-09-13",
+   "provenance": "docs/IMPLEMENTATION.md VERIFIED block of 2026-09-13; retained by scripts/ore_smoke.py",
+   "about": "simulation samples retained in the pinned ORE example",
+   "documents": {
+    "docs/ORE.md": "1000 simulation samples and seed 42"
+   }
+  },
+  "ore_seed": {
+   "value": 42,
+   "kind": "pinned",
+   "observed": "2026-09-13",
+   "provenance": "docs/IMPLEMENTATION.md VERIFIED block of 2026-09-13; retained by scripts/ore_smoke.py",
+   "about": "simulation seed retained in the pinned ORE example",
+   "documents": {
+    "docs/ORE.md": "simulation samples and seed 42"
+   }
+  },
+  "ore_version": {
+   "value": "1.8.16.0",
+   "kind": "pinned",
+   "observed": "2026-09-13",
+   "provenance": "docs/IMPLEMENTATION.md VERIFIED block of 2026-09-13; the wheel version the example was run against",
+   "about": "ORE release the pinned example was run against",
+   "documents": {
+    "docs/ORE.md": "ORE v1.8.16.0",
+    "README.md": "Version 1.8.16.0 was tested"
+   }
+  },
+  "ore_commit": {
+   "value": "b1f239332fdd51e5c514dd6de34a665fe0ff8326",
+   "kind": "pinned",
+   "observed": "2026-09-13",
+   "provenance": "docs/IMPLEMENTATION.md VERIFIED block of 2026-09-13; the revision scripts/ore_smoke.py verifies before copying example inputs",
+   "about": "upstream ORE revision behind the pinned example",
+   "documents": {
+    "docs/ORE.md": "`b1f239332fdd51e5c514dd6de34a665fe0ff8326`",
+    "docs/IMPLEMENTATION.md": "`b1f239332fdd51e5c514dd6de34a665fe0ff8326`"
+   }
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "risk-desk-hosted",
+  "version": "0.2.0",
+  "description": "Portfolio risk over the hosted Risk Desk MCP at riskdesk.avidquant.com, from data you supply or a shipped synthetic example: VaR and Expected Shortfall under several tail models with backtests, signed linear exposure, option Greeks and revaluation, VaR and ES attribution, limits and what-if, liquidity-adjusted VaR, explicit, historical and reverse stress scenarios that carry no probability, SA-CCR and exposure profiles, portfolio credit VaR and FRTB capital pieces. No market data is fetched and no local install is needed. Counterparty XVA is local only. Research software, not investment advice. Model and data errors are possible. Verify material results independently.",
+  "author": {
+    "name": "Iman Samizadeh"
+  },
+  "homepage": "https://github.com/Iman/agent-driven-risk-desk-and-skills",
+  "repository": "https://github.com/Iman/agent-driven-risk-desk-and-skills",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "keywords": [
+    "risk",
+    "value-at-risk",
+    "expected-shortfall",
+    "stress-testing",
+    "portfolio-risk",
+    "quantitative-finance",
+    "mcp",
+    "remote-mcp",
+    "skills",
+    "claude-skills",
+    "agent-skills",
+    "backtesting",
+    "credit-risk",
+    "frtb",
+    "sa-ccr"
+  ],
+  "documentationUrl": "https://github.com/Iman/agent-driven-risk-desk-and-skills/blob/main/plugins/risk-desk-hosted/README.md",
+  "privacyPolicyUrl": "https://riskdesk.avidquant.com/privacy",
+  "termsOfServiceUrl": "https://riskdesk.avidquant.com/terms",
+  "supportUrl": "https://riskdesk.avidquant.com/support",
+  "icon": "./assets/openai-directory-icon.png"
+}
